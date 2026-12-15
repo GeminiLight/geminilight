@@ -52,8 +52,8 @@ I'm happy to discuss research and open-source collaborations in these areas.
 
 <!-- github-stats:start -->
 <p align="center">
-  <strong>2,148</strong> stars &nbsp; &nbsp; &nbsp;
-  <strong>38</strong> public repos &nbsp; &nbsp; &nbsp;
+  <strong>2,147</strong> stars &nbsp; &nbsp; &nbsp;
+  <strong>39</strong> public repos &nbsp; &nbsp; &nbsp;
   <strong>123</strong> followers
 </p>
 <!-- github-stats:end -->
